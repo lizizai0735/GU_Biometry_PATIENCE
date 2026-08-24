@@ -55,30 +55,17 @@ pip install torch torchvision timm albumentations opencv-python pandas tqdm nump
 ## 💻 Usage Guide
 
 ### 1. Training (Semi-Supervised Mode)
-The training pipeline automatically splits the dataset, filters split-screen artifacts, and optimizes using AdamW with OneCycleLR scheduling.
 
 ```bash
 python train.py --val-split 0.2
 ```
 
-*To resume training from the latest checkpoint:*
-```bash
-python train.py --resume ./checkpoints_pro1/latest_training_state.pth
-```
-
 ### 2. Inference & Evaluation
-Run the inference script to evaluate multi-modal architectures and generate coordinate predictions on a validation folder structure.
 
 ```bash
 python model.py \
     --data-root ./val_data \
-    --model-path ./checkpoints_pro1/best_model.pth \
+    --model-path ./checkpoints/best_model.pth \
     --output-dir ./predictions \
     --batch-size 8
 ```
-
----
-
-## 📊 Evaluation Metrics
-
-Model performance is evaluated using **Mean Radial Error (MRE)** measured in pixels. Predictions are dynamically scaled back to original image dimensions, ensuring robust and clinically meaningful evaluation across valid labeled keypoints.
