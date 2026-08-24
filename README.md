@@ -2,6 +2,7 @@
 
 <div align="center">
 
+
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c.svg)](https://pytorch.org/)
 
@@ -44,10 +45,18 @@ By combining supervised heatmap/coordinate supervision with a **Semi-Supervised 
 
 ## ⚙️ Installation & Requirements
 
-Ensure you have a CUDA-enabled GPU and a modern PyTorch environment configured. Install the dependencies using:
+Ensure you have a CUDA-enabled GPU and a modern PyTorch environment configured. The environment dependencies are specified in `requirements.txt`.
 
-```bash
-pip install torch torchvision timm albumentations opencv-python pandas tqdm numpy
+### **1. Install PyTorch:**  
+
+```
+pip install torch torchvision torchaudio
+```
+
+### **2. Install Project Dependencies:**
+
+```
+pip install -r requirements.txt
 ```
 
 ---
