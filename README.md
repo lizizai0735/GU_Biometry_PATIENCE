@@ -13,7 +13,7 @@ A robust, semi-supervised deep learning framework designed for precise anatomica
 
 ## 🌟 Overview
 
-This repository provides an enterprise-grade deep learning solution for automated medical ultrasound biometry and echocardiography analysis. It handles multi-task keypoint regression across diverse clinical anatomical landmarks (e.g., **A4C, AOP, FA, HC, IVC, PLAX, PSAX, fetal_femur, FUGC**). 
+This repository provides an deep learning solution for automated medical ultrasound biometry and echocardiography analysis. It handles multi-task keypoint regression across diverse clinical anatomical landmarks (e.g., **A4C, AOP, FA, HC, IVC, PLAX, PSAX, fetal_femur, FUGC**). 
 
 By combining supervised heatmap/coordinate supervision with a **Semi-Supervised Mean Teacher** paradigm, the pipeline efficiently leverages massive pools of unlabeled ultrasound data while maintaining strict geometric and spatial fidelity.
 
