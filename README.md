@@ -4,8 +4,6 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c.svg)](https://pytorch.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active%20Development-orange.svg)]()
 
 A robust, semi-supervised deep learning framework designed for precise anatomical keypoint localization in ultrasound imagery. Powered by foundational Vision Transformers (**DINOv2**) and **Differentiable Spatial to Numerical Transforms (DSNT)**.
 
